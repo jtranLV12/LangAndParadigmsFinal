@@ -77,6 +77,66 @@
 (earned-credits bob-grades)
 ; 6
 
+(count-courses '())
+; 0
+(total-credits '())
+; 0
+(earned-credits '())
+; 0
+
+(define (extract-grades records)
+    (map (lambda (record) (second record)) records)
+)
+(extract-grades alice-grades)
+; '(95 85 90 80)
+
+(define (passed-courses records)
+    (filter (lambda (record) (>= (second record) 60)) records)
+)
+(passed-courses bob-grades)
+;
+
+(define (failed-courses records)
+    (filter (lambda (record) (<= (second record) 60)) records)
+)
+(failed-courses bob-grades)
+; '((cs102 55 3))
+
+(define (honor-courses records)
+    (filter (lambda (record) (>= (second record) 90)) records)
+)
+(honor-courses alice-grades)
+; '((cs101 95 3) (math101 90 3))
+
+
+(define (calculate-average records)
+  (if (empty? records) 0
+        (exact->inexact
+      (/ (foldl + 0 (map (lambda (record) (second record)) records))
+        (length records))))
+)
+(calculate-average alice-grades)
+; 87.5
+
+(define (apply-to-grades func records)
+    (map (lambda (record) (func (second record))) records)
+)
+(apply-to-grades
+(lambda (grade) (+ grade 5))
+alice-grades)
+; '(100 90 95 85)
+
+(define (calculate-gpa records)
+    (if (empty? records) 0 
+        (/ (foldl + 0 (map (lambda (record) (* (grade-points (second record)) (third record))) records))
+        (foldl + 0 (map (lambda (record) (third record)) records)))
+    )
+)
+(calculate-gpa alice-grades)
+; 3.5
+
+
+
 
 
 
