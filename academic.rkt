@@ -135,7 +135,14 @@ alice-grades)
 (calculate-gpa alice-grades)
 ; 3.5
 
-
+(define (academic-standing records)
+(cond [(empty? records) (displayln "No records")]
+    [(>= (calculate-gpa records) 4.0) (displayln "Excellent")]
+    [(>= (calculate-gpa records) 3.4) (displayln "Good")]
+    [(>= (calculate-gpa records) 2.4) (displayln "Satisfactory")]
+    [else (displayln "Academic Probation")]))
+(academic-standing alice-grades)
+; Good
 
 
 
