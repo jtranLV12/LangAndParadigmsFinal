@@ -144,6 +144,31 @@ alice-grades)
 (academic-standing alice-grades)
 ; Good
 
+(display "Expected results") 
+(newline)
+
+(define (record-results records)
+    (display (~r (calculate-average records) #:precision '(= 2)))
+    (display " ")
+    (display (~r (calculate-gpa records) #:precision '(= 2)))
+    (display " ")
+    (display (earned-credits records))
+    (display " ")
+    (display (academic-standing records))
+    (newline)
+)
+(display "Alice")
+(newline)
+(record-results alice-grades)
+(display "Bob")
+(newline)
+(record-results bob-grades)
+(display "Charlie")
+(newline)
+(record-results charlie-grades)
+(display "Diana")
+(newline)
+(record-results diana-grades)
 
 
 
