@@ -1,8 +1,8 @@
-<doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name = "viewpoint" content="width=device-width, initial-scale = 1.0">
+    <meta name = "viewport" content="width=device-width, initial-scale = 1.0">
     <title>University Registration System</title>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
@@ -13,17 +13,14 @@
         <p class = "subtitle">Student Academic Information Portal</p>
     </header>
     <section class = "dropdown-students">
-        <h3>Select Student</h3>
-        <label for="student-id"></label>
+        <label for="student-id">Select Student</label>
         <select id="student-id" class="dropdown-style">
             <option value="s001">Alice -- s001</option>
             <option value="s002">Bob -- s002</option>
             <option value="s003">Charlie -- s003</option>
             <option value="s004">Diana -- s004</option>
         </select>
-    </section>
-    <section class="submit-student-btn">
-        <button type="submit-info" id="student-info-btn">Show Student Information</button>
+        <button type="button" id="student-info-btn">Show Student Information</button>
     </section>
     <section id="student-info" hidden>
         <h2>Student Information</h2>
@@ -32,26 +29,28 @@
         <p id="gpa-output"></p>
     </section>
     <section class = "dropdown-courses">
-        <h2>Course Eligibility</h1>
+        <h2>Course Eligibility</h2>
         <label for="course-id">Select Course</label>
-        <select id="student-id">
+        <select id="course-id" class="courses-style">
             <option value="CS101">CS101</option>
             <option value="CS102">CS102</option>
-            <option value="CS201">CS301</option>
+            <option value="CS201">CS201</option>
+            <option value="CS301">CS301</option>
             <option value="CS302">CS302</option>
             <option value="CS303">CS303</option>
             <option value="MATH101">MATH101</option>
             <option value="MATH201">MATH201</option>
             <option value="WEB101">WEB101</option>
         </select>
-        <button type="submit-course" id="check-eligibility-btn">Check Eligibility</button>
+        <button type="button" id="check-eligibility-btn">Check Eligibility</button>
     </section>
     <section id="course-eligibility-info" hidden>
         <h2>Course Eligibility Information</h2>
-        <div id="courses-output"></div>
+        <p id="eligibility-output"></p>
     </section>
     <footer>
         <p>Jennifer Tran's Languages and Paradigms Final Project</p>
     </footer>
 
 </body>
+</html>

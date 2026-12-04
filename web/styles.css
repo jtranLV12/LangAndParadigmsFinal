@@ -24,7 +24,10 @@ body {
 }
 .app-header {
     background-color: var(--card-bg);
+    width: 700 px;
+    margin: 10px;
     border-radius: 8px;
+    padding: 4px 120px;
 }
 .dropdown-students {
     background-color: var(--second-card-bg);
@@ -35,6 +38,10 @@ body {
     color: var(--text-primary);
 }
 .dropdown-style {
+    display: flex;
+    flex-direction: column;   /* Stacks the label on top of the dropdown */
+    align-items: flex-start;  /* Aligns both items to the left edge */
+    gap: 6px;
     width: 700px;
     background-color: var(--card-card-bg);
     border-color: var(--border-color);
@@ -42,12 +49,7 @@ body {
     padding: 10px;
     border-radius: 8px;
 }
-.submit-student-btn {
-    display: flex;
-    justify-content: center;
-    background-color: var(--border-bg);
-    border-radius: 8px;
-}
+
 #student-info-btn {
     width: 700px;
     max-width: 100%;
@@ -56,4 +58,57 @@ body {
     border-radius: 8px;
     background-color: var(--box-bg);
     color: var(--text-primary);
+}
+#student-info-btn:hover {
+    background-color:#656580
+}
+
+.dropdown-courses {
+    background-color: var(--second-card-bg);
+    border-radius: 8px;
+}
+.course-id {
+    width: 700px;
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+    padding: 10px;
+    border-radius: 8px;
+}
+.courses-style {
+    display: flex;
+    flex-direction: column;   /* Stacks the label on top of the dropdown */
+    align-items: flex-start;  /* Aligns both items to the left edge */
+    gap: 6px;
+    width: 700px;
+    background-color: var(--card-card-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+    padding: 10px;
+    border-radius: 8px;
+}
+.courses-style option {
+    background-color: var(--second-card-bg);
+    color: var(--text-primary);
+}
+#check-eligibility-btn {
+    width: 700px;
+    max-width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    background-color: var(--box-bg);
+    color: var(--text-primary);
+}
+#check-eligibility-btn:hover {
+    background-color:#656580
+}
+.eligible {
+    color: #30b259;
+    background-color: var(--card-bg);
+}
+
+.not-eligible {
+    color: #be203d;
+    background-color: var(--card-bg);
 }
