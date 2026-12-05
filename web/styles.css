@@ -1,6 +1,6 @@
 * {
     margin: 0.5rem;
-    padding: 0.5rem;
+    padding: 0.3rem;
     box-sizing: border-box;
     place-items: center;
 }
@@ -15,7 +15,7 @@
   --box-bg: #b5b1d2;
 }
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana;
     background-color: var(--bg-color);
     color: var(--text-primary);
     padding: 20px;
@@ -63,6 +63,14 @@ body {
     background-color:#656580
 }
 
+#student-info {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    margin: 1px;
+    padding: 5px;
+    width: 700px;
+}
+
 .dropdown-courses {
     background-color: var(--second-card-bg);
     border-radius: 8px;
@@ -103,12 +111,17 @@ body {
 #check-eligibility-btn:hover {
     background-color:#656580
 }
-.eligible {
-    color: #30b259;
+#course-eligibility-info {
     background-color: var(--card-bg);
+    border-radius: 8px;
+    margin: 1px;
+    padding: 15px;
+    width: 700px;
+}
+.eligible {
+    color: #47d772;
 }
 
 .not-eligible {
     color: #be203d;
-    background-color: var(--card-bg);
 }
