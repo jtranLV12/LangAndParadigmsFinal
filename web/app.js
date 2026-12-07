@@ -68,7 +68,11 @@ function showInformation() {
             const course = student.courses[i];
             const grade = student.grades[i];
             const gradeOutput = document.createElement("p");
-            gradeOutput.textContent = `${course}: ${grade}`;
+            if (grade >= 60) {
+                gradeOutput.textContent = `${course}: ${grade} (PASSED)`;
+            } else {
+                gradeOutput.textContent = `${course}: ${grade} (FAILED)`;
+            }
             gradesOutput.appendChild(gradeOutput);
         }
 
