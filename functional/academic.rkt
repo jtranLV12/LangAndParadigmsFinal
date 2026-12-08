@@ -144,7 +144,7 @@ alice-grades)
 (academic-standing alice-grades)
 ; Good
 
-(display "Expected results: Student, Average GPA, Earned credits, Standing") 
+(display "Expected results: Student, Average, GPA, Earned credits, Standing") 
 (newline)
 
 (define (record-results records)
