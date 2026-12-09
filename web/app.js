@@ -64,22 +64,23 @@ function showInformation() {
     if (student) {
         const average = calculateAverage(student.grades);
         const gpa = calculateGPA(student.grades);
+        
         for (let i = 0; i < student.courses.length; i++) {
             const course = student.courses[i];
             const grade = student.grades[i];
             const gradeOutput = document.createElement("p");
             if (grade >= 60) {
-                gradeOutput.textContent = `${course}: ${grade} (PASSED)`;
+                gradeOutput.textContent = course + ': ' + grade + ' (PASSED)';
             } else {
-                gradeOutput.textContent = `${course}: ${grade} (FAILED)`;
+                gradeOutput.textContent = course + ': ' + grade + ' (FAILED)';
             }
             gradesOutput.appendChild(gradeOutput);
         }
 
         document.querySelector("#student-info").hidden = false;
-        document.querySelector("#student-name").textContent = `Name: ${student.name}`;
-        document.querySelector("#average-output").textContent = `Average Grade: ${average.toFixed(2)}`;
-        document.querySelector("#gpa-output").textContent = `GPA: ${gpa.toFixed(2)}`;
+        document.querySelector("#student-name").textContent = 'Name: ' + student.name;
+        document.querySelector("#average-output").textContent = 'Average Grade: ' + average.toFixed(2);
+        document.querySelector("#gpa-output").textContent = 'GPA: ' + gpa.toFixed(2);
     }
 }
 
@@ -96,7 +97,7 @@ function checkEligibility(student, course) {
     const eligibilityOutput = document.querySelector("#eligibility-output");
 
     if (hasPassed(student, course)) {
-        eligibilityOutput.textContent = `${student.name} has already passed ${course}.`;
+        eligibilityOutput.textContent = student.name + ' has already passed ' + course;
         eligibilityOutput.className = "not-eligible";   //Changes class to create a green text output for eligible students
         return;
     }
@@ -105,10 +106,10 @@ function checkEligibility(student, course) {
     const missingCourses = requiredCourses.filter(requiredCourse => !hasPassed(student, requiredCourse));
 
     if (missingCourses.length === 0) {
-        eligibilityOutput.textContent = `${student.name} is eligible to take this course.`;
+        eligibilityOutput.textContent = student.name + ' is eligible to take this course.';
         eligibilityOutput.className = "eligible";   //Changes class to create a green text output for eligible students
     } else {
-        eligibilityOutput.textContent = `${student.name} is not eligible to take this course. Missing: ${missingCourses.join(", ")}.`;
+        eligibilityOutput.textContent = student.name + ' is not eligible to take this course. Missing: ' + missingCourses.join(", ");
         eligibilityOutput.className = "not-eligible";   //Changes class to red text for non-eligible
     }
 }

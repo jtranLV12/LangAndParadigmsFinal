@@ -39,8 +39,8 @@ body {
 }
 .dropdown-style {
     display: flex;
-    flex-direction: column;   /* Stacks the label on top of the dropdown */
-    align-items: flex-start;  /* Aligns both items to the left edge */
+    flex-direction: column;   
+    align-items: flex-start;
     gap: 6px;
     width: 700px;
     background-color: var(--card-card-bg);
@@ -85,8 +85,8 @@ body {
 }
 .courses-style {
     display: flex;
-    flex-direction: column;   /* Stacks the label on top of the dropdown */
-    align-items: flex-start;  /* Aligns both items to the left edge */
+    flex-direction: column;
+    align-items: flex-start;
     gap: 6px;
     width: 700px;
     background-color: var(--card-card-bg);
